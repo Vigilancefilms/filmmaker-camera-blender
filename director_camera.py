@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 Adam Edward Brooks
-bl_info={"name":"Director Camera","author":"Adam Edward Brooks","version":(1,2,0),"blender":(5,0,0),"location":"3D View > Sidebar (N) > DIRECTOR","description":"Fly the camera like a game, save shots, record a move, export for ComfyUI","category":"Camera"}
+bl_info={"name":"Filmmaker Camera","author":"Adam Edward Brooks","version":(1,2,1),"blender":(5,0,0),"location":"3D View > Sidebar (N) > FILMMAKER","description":"Fly the camera like a game, save shots, record a move, export for ComfyUI","category":"Camera"}
 import bpy,math,time,os,re,shutil,tempfile,json
 from mathutils import Vector as V,Euler,Matrix,Quaternion as Q
 import numpy as np
@@ -528,7 +528,7 @@ class DirectorSettings(bpy.types.PropertyGroup):
     half: BoolProperty(name='Film in half speed (easier)',description='The action plays at half speed while you film. The finished take plays at normal speed',default=True)
     name: StringProperty(name='Name',default='MMA')
 class Base:
-    bl_space_type='VIEW_3D'; bl_region_type='UI'; bl_category='DIRECTOR'
+    bl_space_type='VIEW_3D'; bl_region_type='UI'; bl_category='FILMMAKER'
     def line(s,b,x,c):
         r=b.row(align=True); n=f'{x.name}   {x.data.lens:.0f}mm'
         if 'range' in x: n+=f"   {(x['range'][1]-x['range'][0]+1)/bpy.context.scene.render.fps:.1f}s"

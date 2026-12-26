@@ -1,10 +1,10 @@
-# Director Camera
+# Filmmaker Camera for Blender
 
-**Fly the camera in Blender like a game. Keep the angles you like, build a move from keyframes or record it live, then export it for ComfyUI.**
+**A free Blender add-on for filmmakers. Fly the camera like a game. Keep the angles you like, build a move from keyframes or record it live, then export it for ComfyUI.**
 
 By Adam Edward Brooks
 
-I'm a filmmaker, and I wanted to find a shot the way I would on set: walk around, look through the lens, and keep what works. Director Camera puts that in one panel with plain buttons, so you don't need to know Blender's camera controls or shortcuts.
+I'm a filmmaker, and I wanted to find a shot the way I would on set: walk around, look through the lens, and keep what works. Filmmaker Camera puts that in one panel with plain buttons, so you don't need to know Blender's camera controls or shortcuts.
 
 ## What it does
 
@@ -21,13 +21,13 @@ I'm a filmmaker, and I wanted to find a shot the way I would on set: walk around
 1. Download [`director_camera.py`](director_camera.py).
 2. In Blender, go to **Edit > Preferences > Add-ons**.
 3. Open the small arrow menu at the top right, choose **Install from Disk**, and pick the file.
-4. Make sure **Director Camera** is checked.
+4. Make sure **Filmmaker Camera** is checked.
 
-Put your mouse over the 3D view and press **N**. The panel is in the **DIRECTOR** tab.
+Put your mouse over the 3D view and press **N**. The panel is in the **FILMMAKER** tab.
 
 ## Use it
 
-<img src="images/panel.png" alt="The Director Camera panel" align="right" width="260">
+<img src="images/panel.png" alt="The Filmmaker Camera panel" align="right" width="260">
 
 ### 1. Fly
 
